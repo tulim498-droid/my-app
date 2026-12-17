@@ -1,0 +1,6 @@
+{
+  "name": "Flappy Dragon",
+  "description": "Fly a fire-breathing dragon through an enchanted fantasy realm, roast obstacles, collect gold coins, and set high scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
