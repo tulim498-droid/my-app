@@ -31,7 +31,7 @@ jobs:
         run: npm install --legacy-peer-deps
 
       - name: Build
-        run: npm run build
+        run: npx vite build --base=/my-app/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
